@@ -1,0 +1,50 @@
+# Tailoring profile — BCM Solutions "AI Workflow & Agentic Automation Engineer – Claude Code & CI/CD" (freelancermap, 2026-11-30).
+# Facts come from data/*.csv; this only selects/orders/re-frames.
+# Not claimed: C#/.NET, Amazon Bedrock, Vitest, Storybook, AWS Secrets Manager.
+# Re-render after editing:  python3 -m gen tailor --profile <this file> --pdf
+
+slug: bcm-agentic-automation
+lang: de
+title: Jens Laufer — Agentic Automation Engineer (Claude Code, GitHub Actions, Quality Gates)
+headline: Agenten-Strecken mit Claude Code — vom prüfbaren Ticket über Runner und Quality Gate bis zur Abnahme des Pull Requests
+stack_line: Claude Code (headless) · Agent-Harness · Tool-Use / MCP · Quality Gates · GitHub Actions · GitLab CI · OIDC / OAuth2 · Docker · TypeScript · React · Vue 3 · Playwright · Python · Java / Spring Boot · TDD
+pitch: >-
+  Ich baue und betreibe seit März 2026 Agenten-Strecken mit Claude Code im
+  Headless-Betrieb. Ein Auftrag nennt Repository, Umfang und
+  Abnahmekriterien; ein Runner führt ihn in einem isolierten Worktree aus,
+  das Quality Gate läuft vor jedem Push, und den Pull Request merged ein
+  Mensch. 759 Aufträge sind so gelaufen. Darauf aufbauend entwickle ich
+  Fabrik, ein Harness, das vage Tickets zurückweist, bevor ein Agent rät.
+  Über 40 eigene Prüfwerkzeuge messen die Arbeit der Agenten an der
+  Wirklichkeit statt an ihrem Bericht.
+  {career_years} Jahre als freiberuflicher Entwickler, deshalb lese und
+  bewerte ich die Pull Requests der Agenten selbst.
+highlights:
+- "**Agenten-Strecke im Betrieb (seit 03/2026):** Auftragsdatei mit Repository, Umfang und Abnahmekriterien, Runner im isolierten Worktree, **Quality Gate** (Unit-Tests, Build, Review) vor jedem Push, Merge durch einen Menschen. **759 Aufträge** bisher."
+- "**Deckel und Leitplanken:** Modellwahl je Auftrag gegen ein Token-Budget, harte Zeitlimits je Lauf, höchstens ein neuer Pull Request je Repository und Nacht, Freigabe-Gates vor allem Unumkehrbaren."
+- "**Ticketqualität:** Fabrik prüft jedes Ticket auf Umsetzbarkeit und weist vage Tickets zurück, bevor der Agent plant; PR-Kommentare fließen zurück in die Schleife."
+- "**Prüfen statt glauben:** über 40 eigene Prüfwerkzeuge mit eigenen Tests — ein Testlauf, der nie startete, gilt als Fehler; „unbekannt“ wird nie als „gesund“ gemeldet."
+- "**Code-Review aus der Praxis:** Java/Spring-Boot-Microservices mit React-Frontend bei Brunata, Vue.js mit Python-Backend, TypeScript-Extensions mit Playwright-End-to-End-Tests; CI/CD in GitHub Actions und GitLab CI."
+- "**Auth und Secrets:** eigener OIDC-konformer Auth-Server (OAuth2 mit PKCE, RS256-JWTs je Mandant) im Betrieb."
+include_projects:
+- 27
+- 23
+- 0
+- 28
+- 24
+- 25
+- 2
+- 1
+- 6
+- 13
+emphasize_skills:
+- Claude Code
+- GitHub Actions
+- GitLab CI
+- Tool Use / MCP
+- TypeScript
+- React
+- Playwright
+- Docker
+rate: 95 €/h remote, 100 €/h vor Ort
+rate_note: netto

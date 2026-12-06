@@ -30,6 +30,8 @@ def _chromium() -> str:
 
 def to_pdf(html_path: str | Path, pdf_path: str | Path) -> Path:
     html_path, pdf_path = Path(html_path).resolve(), Path(pdf_path).resolve()
+    # Remove the old PDF so a run that writes nothing fails instead of keeping it.
+    pdf_path.unlink(missing_ok=True)
     with tempfile.TemporaryDirectory() as profile:
         cmd = [
             _chromium(), "--headless", "--no-sandbox", "--disable-gpu",
@@ -41,7 +43,9 @@ def to_pdf(html_path: str | Path, pdf_path: str | Path) -> Path:
         # exit even on success, so success is judged by the output file, not rc.
         subprocess.run(cmd, capture_output=True, timeout=120)
     if not pdf_path.exists() or pdf_path.stat().st_size < 1000:
-        raise RuntimeError(f"PDF export produced no usable file at {pdf_path}")
+        raise RuntimeError(
+            f"PDF export produced no usable file at {pdf_path} "
+            "(snap Chromium cannot read /tmp or hidden dirs)")
     return pdf_path
 
 

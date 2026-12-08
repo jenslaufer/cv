@@ -1,0 +1,76 @@
+# Tailoring profile — Progressive Recruitment (SThree), Fullstack Software Engineer, Nürnberg, 08.12.2026.
+# Not claimed (no evidence in data/): Kotlin, Angular 2+, gRPC, GraphQL, Micronaut, Gradle, SonarQube, OpenShift, DB2, SQL Server.
+# Facts come from data/*.csv; this only selects/orders/re-frames.
+# headline/stack_line/pitch/highlights: leave blank to use the base CV.
+# include_projects: project ids from data/*.csv, render order = listed order.
+# Re-render after editing:  python -m gen tailor --profile <this file>
+
+slug: progressive-fullstack-java-spring
+title: Jens Laufer — Fullstack Software Engineer (Java, Spring Boot)
+headline: Fullstack Software Engineer — Java- und Spring-Boot-Microservices mit REST/OpenAPI, Web-Frontends, CI/CD und KI-gestützter Entwicklung
+stack_line: Java · Spring Boot · Microservices · REST / OpenAPI · SOAP · JavaScript / TypeScript · Vue.js · AngularJS · OAuth2 / OpenID Connect · Keycloak · Docker · Kubernetes · Maven · Jenkins · GitLab CI · PostgreSQL · Oracle · Claude Code
+pitch: >-
+  {career_years} Jahre Softwareentwicklung, seit 2015 vor allem Backend und
+  Fullstack mit Java und Spring Boot in Microservices-Architekturen mit
+  REST-Schnittstellen (OpenAPI):
+  Rechnungsplattform der DVAG, Gerätekonfiguration der Deutschen Telekom,
+  Heizkostenabrechnung bei Brunata, Connected Van bei Volkswagen. Bei der
+  Telekom habe ich einen Prototyp in den Produktionsbetrieb überführt.
+  Frontends habe ich mit Vue.js und AngularJS gebaut. Seit Oktober 2025
+  arbeite ich täglich mit KI-Coding-Agenten (Claude Code): Agenten setzen
+  Aufträge testgetrieben bis zum Pull Request um, vor jedem Push läuft ein
+  Quality Gate mit Unit-Tests, Build und Review, gemergt wird von einem
+  Menschen.
+einsatzort: remote, 2 Tage/Woche vor Ort in Nürnberg
+remote_pct: 60 %
+onsite_pct: 40 %
+highlights: []
+include_projects:
+- 27
+- 0
+- 2
+- 4
+- 5
+- 6
+- 11
+- 13
+- 14
+- 15
+- 16
+- 17
+- 18
+- 19
+emphasize_skills:
+- CSS
+- Docker
+- Git
+- Java
+- JavaScript
+- Keycloak
+- Konzeption
+- Kubernetes
+- Maven
+- Microservices
+- OpenAPI
+- OpenID Connect
+- REST
+- Scrum
+- SOAP
+- Spring
+- Spring Boot
+- TypeScript
+_scores:
+  0: 1
+  2: 8
+  4: 9
+  5: 9
+  6: 8
+  11: 10
+  13: 9
+  14: 9
+  15: 7
+  16: 12
+  17: 7
+  18: 4
+  19: 5
+lang: de

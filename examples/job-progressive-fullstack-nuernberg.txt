@@ -1,0 +1,38 @@
+Freelance: Software Engineer Fullstack (m/w/d) | Java, Kotlin, Angular, Spring Boot | Nürnberg / Remote
+Quelle: Progressive Recruitment (SThree), Mail vom 08.12.2026
+
+Migration einer bestehenden Altanwendung in eine moderne Portallandschaft.
+Start 01.01.2027, Laufzeit bis 30.06.2027, Option auf Verlängerung. Vollzeit (39 h/Woche).
+3 Tage remote, 2 Tage vor Ort in Nürnberg. Scrum-Team, 2-wöchige Sprints.
+
+Aufgaben:
+- Konzeption, Entwicklung und Weiterentwicklung moderner Webanwendungen
+- Entwicklung von Frontend- und Backend-Komponenten
+- Integration und Entwicklung von REST-, gRPC- und SOAP-Schnittstellen
+- Umsetzung von API-First-Ansätzen
+- Entwicklung und Optimierung von Datenbankmodellen und Datenprodukten
+- Mitarbeit in Mono-Repository-Umgebungen
+- Unterstützung bei der Modernisierung und Migration bestehender Anwendungen
+- Implementierung von Unit-, Integrations-, API- und End-to-End-Tests
+- Integration automatisierter Qualitätsprüfungen in CI/CD-Pipelines
+- Durchführung von Code Reviews sowie Fehler- und Performanceanalysen
+- Umsetzung von Monitoring-, Logging- und Observability-Anforderungen
+- Erstellung technischer Dokumentationen
+- Einsatz von KI-gestützten Entwicklungswerkzeugen für Entwicklung, Refactoring, Testing und Dokumentation
+
+Anforderungen:
+- Mehrjährige Erfahrung als Fullstack Developer / Software Engineer
+- Sehr gute Kenntnisse in Java, Kotlin, JavaScript und TypeScript
+- Erfahrung mit Angular, HTML5 und CSS
+- Sehr gute Kenntnisse in Spring Framework und Spring Boot
+- Idealerweise Erfahrung mit Micronaut
+- Erfahrung mit REST, SOAP, gRPC, GraphQL und OpenAPI
+- Kenntnisse im Bereich SQL, DB2 und Microsoft SQL Server
+- Erfahrung mit Docker, Kubernetes, OpenShift sowie Azure-Technologien
+- Sicherer Umgang mit Git, Maven, Gradle, SonarQube und Nexus
+- Erfahrung mit CI/CD, Cloud-Native-Architekturen und Microservices
+- Kenntnisse in OAuth 2.0, OpenID Connect und Keycloak
+- Erfahrung mit Secure Coding und den OWASP Top 10
+- Kenntnisse in Monitoring, Logging, Tracing und Observability
+- Erfahrung in agilen Scrum-Teams
+- Erfahrung im produktiven Einsatz von KI-gestützten Entwicklungswerkzeugen

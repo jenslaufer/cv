@@ -129,3 +129,4 @@ tech_id,tech,category
 129,Pydantic,Microservices / Backend
 130,Polars,Data Science
 131,Telegram Bot API,API / Integration
+132,Stripe,API / Integration

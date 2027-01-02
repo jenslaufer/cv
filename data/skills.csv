@@ -16,6 +16,7 @@ Sprachen,Python
 Sprachen,R
 Sprachen,Groovy
 Microservices / Backend,Spring Boot
+Microservices / Backend,FastAPI
 Microservices / Backend,Spring
 Microservices / Backend,Spring Data
 Microservices / Backend,Spring Integration
@@ -47,6 +48,7 @@ Persistenz / Datenbanken,Hibernate
 DevOps / Cloud,Docker
 DevOps / Cloud,Kubernetes
 DevOps / Cloud,Rancher
+DevOps / Cloud,CI/CD (GitHub Actions)
 DevOps / Cloud,GitLab CI
 DevOps / Cloud,Jenkins
 DevOps / Cloud,Maven
